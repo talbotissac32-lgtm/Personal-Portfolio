@@ -4,6 +4,7 @@ This is my personal portfolio that I have created using HTML and CSS. I plan to 
 # Basic HTML Website
 
 A simple website I created to improve my understanding of HTML and CSS.
+Link to the Pages: https://talbotissac32-lgtm.github.io/Personal-Portfolio/
 
 ## Technologies Used
 
